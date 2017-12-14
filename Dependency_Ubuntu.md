@@ -20,6 +20,30 @@ sudo apt-get -y install \
                   libcurl4-openssl-dev \
                   python-software-properties \
                   libffi-dev \
-                  nodejs \
-                  yarn
+                  nodejs \ 
+                  npm \
+                  bash-completion \
+                  nano \ 
+                  vim \
+                  curl \
+                  build-essential \
+                  openssl \
+                  coffeescript \
+                  imagemagick \
+                  libmagickwand-dev \
+                  nginx
+
+### Install NodeJS ###
+curl -sL https://raw.githubusercontent.com/creationix/nvm/v0.31.0/install.sh -o install_nvm.sh
+bash install_nvm.sh
+source ~/.profile
+
+nvm ls-remote
+nvm install [version]
+nvm install 7.10.1
+node -v
+
+### Multi NodeJS ###
+## nvm ls
+## nvm alias default 6.0.0
 ```

@@ -26,6 +26,8 @@ sudo apt-get -y install git-core \
    coffeescript \
    imagemagick \
    libmagickwand-dev \
+   libmysqlclient-dev \
+   libpq-dev \
    nginx
 
 ### Install NodeJS ###

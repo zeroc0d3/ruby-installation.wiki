@@ -22,7 +22,6 @@ sudo apt-get -y install git-core \
    bash-completion \
    nano \
    vim \
-   curl \
    openssl \
    coffeescript \
    imagemagick \

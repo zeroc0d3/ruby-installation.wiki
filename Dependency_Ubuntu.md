@@ -43,4 +43,17 @@ node -v
 ### Multi NodeJS ###
 ## nvm ls
 ## nvm alias default 6.0.0
+
+### Install MySQL (latest) ###
+sudo apt-get -y update
+sudo apt-get -y install mysql-server
+mysql_secure_installation
+
+### Install PostgreSQL (version 9.6.x) ###
+sudo echo 'deb http://apt.postgresql.org/pub/repos/apt/ xenial-pgdg main' > /etc/apt/sources.list.d/pgdg.list
+wget --quiet -O - https://www.postgresql.org/media/keys/ACCC4CF8.asc | \
+  sudo apt-key add -
+  
+sudo apt-get -y update
+sudo apt-get -y install postgresql-9.6 postgresql-client-9.6 postgresql-contrib-9.6
 ```

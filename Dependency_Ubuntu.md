@@ -2,7 +2,7 @@
 
 Dependency libraries for Ubuntu
 
-### Ubuntu 13.x, Ubuntu 14.x, Ubuntu 15.x, Ubuntu 16.x & Ubuntu 17.x
+### Ubuntu 13.x, Ubuntu 14.x, Ubuntu 15.x, Ubuntu 16.x, Ubuntu 17.x & Ubuntu 18.x 
 ```
 sudo apt-get -y update
 sudo apt-get -y install git-core \

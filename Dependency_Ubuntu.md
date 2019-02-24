@@ -6,7 +6,6 @@ Dependency libraries for Ubuntu
 ```
 sudo apt-get -y update
 sudo apt-get -y install git-core \
-   curl \
    zlib1g-dev \
    build-essential \
    libssl-dev \
@@ -28,8 +27,14 @@ sudo apt-get -y install git-core \
    libmagickwand-dev \
    libmysqlclient-dev \
    libpq-dev \
-   nginx
-
+   tar \
+   bzip2 \
+   curl \
+   wget \
+   gnupg \
+   gnupg2 \ 
+   nginx 
+      
 ### Install NodeJS ###
 curl -sL https://raw.githubusercontent.com/creationix/nvm/v0.31.0/install.sh -o install_nvm.sh
 bash install_nvm.sh
